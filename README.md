@@ -5,8 +5,8 @@ Laboratorio de redes neuronales para detectar niveles de agua peligrosos en imá
 ## Preparación
 
 1. Crea un entorno virtual con Python 3.11 e instala las dependencias con `python -m pip install -r requirements.txt`.
-2. Descomprime el ZIP facilitado en `datos/` de modo que quede `datos/RAIN_DATA_ligero/train/`.
-3. Desde la raíz del repositorio, abre Jupyter con `jupyter lab` y entra en `notebooks/practica_dana.ipynb`.
+2. Desde la raíz del repositorio, abre Jupyter con `jupyter lab` y entra en `notebooks/practica_dana.ipynb`.
+3. Ejecuta la primera celda de código. Extrae `datos/RAIN_DATA_ligero.zip` en `datos/RAIN_DATA_ligero/` y reutiliza la carpeta en ejecuciones posteriores.
 
 ## Archivos de trabajo
 
