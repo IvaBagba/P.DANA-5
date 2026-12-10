@@ -4,4 +4,5 @@ __pycache__/
 .DS_Store
 datos/*
 !datos/README.md
+!datos/RAIN_DATA_ligero.zip
 resultados/modelos/
