@@ -1,6 +1,6 @@
 # Datos
 
-Descomprime aquí `RAIN_DATA_ligero.zip`. Dentro de `RAIN_DATA_ligero/` están:
+El ZIP compartido se guarda aquí como `RAIN_DATA_ligero.zip`. La primera celda del cuaderno lo extrae en `RAIN_DATA_ligero/`. Dentro están:
 
 | Ruta | Contenido del ZIP adjunto |
 | --- | --- |
